@@ -9,12 +9,16 @@
     <style>
       body {
         margin: 0;
-        padding: 30px;
+        padding: 20px;
         background: #0f172a;
         color: white;
         font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        box-sizing: border-box;
       }
 
+      * {
+        box-sizing: border-box;
+      }
       .container {
         max-width: 1200px;
         margin: auto;
@@ -72,6 +76,20 @@
       .back:hover {
         background: #1d4ed8;
       }
+
+      .table-wrapper {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        background: white;
+      }
+
+      #heatmap {
+        border-collapse: collapse;
+        margin: 0 auto;
+        white-space: nowrap;
+      }
     </style>
   </head>
 
@@ -79,7 +97,9 @@
     <div class="container">
       <h1 id="title">📊 出題ヒートマップ</h1>
 
-      <table id="heatmap"></table>
+      <div class="table-wrapper">
+        <table id="heatmap"></table>
+      </div>
 
       <div style="text-align: center; margin-top: 20px">
         <a id="analysisLink" class="back" href="#" style="margin-right: 15px">
