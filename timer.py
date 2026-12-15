@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
 
-TOTAL_TIME = 40 * 60  # 40分
+TOTAL_TIME =  40 * 60  # 40分
 
 class DenkoTimer:
     def __init__(self, root):
